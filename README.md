@@ -1,75 +1,136 @@
-# Hi, I'm Sri Arjun V 👋
+ <!-- GitHub Profile README | Sri Arjun V -->
 
-### Aspiring Software Developer | Java | Data Structures & Algorithms
+<div align="center">
 
-🎓 B.Tech Artificial Intelligence & Data Science Student
+# Hey, I'm Sri Arjun V 👋
 
-I'm an aspiring software developer passionate about programming, problem-solving, and building practical applications.
+### Aspiring Full-Stack Developer | React • Java • JavaScript
 
-- 🌱 Currently learning **Java and Data Structures & Algorithms**
-- 💻 Practising coding problems on **LeetCode**
-- 🚀 Building projects to strengthen my development skills
-- 🎯 Working towards becoming a skilled Software Engineer
+*Building real-world applications. Learning continuously. Improving with every commit.*
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://my-personal-portfolio-m4ti.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github)](https://github.com/sriarjun2)
+
+</div>
 
 ---
 
-### 🛠️ Technical Skills
+## 👨‍💻 About Me
 
-**Programming Languages**
-- Java
-- JavaScript
-- HTML
-- CSS
+I'm a B.Tech Artificial Intelligence & Data Science student passionate about software development, problem-solving, and building practical applications.
+
+- 🚀 Developing full-stack web applications.
+- 💻 Working with React, JavaScript, Java, and Supabase.
+- 🧠 Learning Data Structures & Algorithms using Java.
+- 🔐 Exploring authentication, databases, and application security.
+- 🎯 Working towards becoming a skilled Software Engineer.
+
+---
+
+## ⚡ Tech Stack
+
+**Languages**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 **Frameworks & Libraries**
-- React
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+
+**Database & Backend Services**
+
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 
 **Tools & Platforms**
-- Git
-- GitHub
-- VS Code
-- Vercel
 
-**Core Concepts**
-- Object-Oriented Programming
-- Data Structures & Algorithms (Currently Learning)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 ---
 
-### 🚀 Featured Projects
+## 🚀 Featured Projects
 
-#### 1. Modern To-Do List Application
-A task management application with recurring tasks, completion tracking, analytics, and a modern dark interface.
+### 1. Pure Tech – Business Management System
 
-- 🌐 [Live Demo](https://my-todo-list-vwkt.vercel.app)
-- 💻 [Source Code](https://github.com/sriarjun2/my-todo-list)
+A full-stack business management platform developed for my father's Electrical & Plumbing Services business.
 
-#### 2. Personal Portfolio Website
-A responsive portfolio website showcasing my profile, technical skills, education, and projects.
+- Owner dashboard and employee management.
+- Attendance and expense management.
+- Customer registration, login, and enquiries.
+- Customer reviews and project photo gallery.
+- Role-based authentication and database security.
+- React, Vite, Supabase, and PostgreSQL.
 
-- 🌐 [Live Demo](https://my-personal-portfolio-m4ti.vercel.app)
-- 💻 [Source Code](https://github.com/sriarjun2/my-personal-portfolio)
+**[🌐 Live Website](https://pure-tech-management.vercel.app) | [💻 Project Showcase](https://github.com/sriarjun2/pure-tech-project-demo)**
+
+### 2. Personal Portfolio Website
+
+A responsive personal portfolio showcasing my skills, development journey, education, and projects.
+
+**[🌐 Live Portfolio](https://my-personal-portfolio-m4ti.vercel.app) | [💻 Source Code](https://github.com/sriarjun2/my-personal-portfolio)**
+
+### 3. Modern To-Do List Application
+
+A task management application featuring recurring tasks, completion tracking, analytics, and a modern dark interface.
+
+**[🌐 Live Demo](https://my-todo-list-vwkt.vercel.app)**
+
+### 4. Smart Expense Tracker
+
+A project focused on tracking expenses and organizing personal financial information.
+
+### 5. Java DSA Practice
+
+Practising Java programming, problem-solving, and Data Structures & Algorithms.
 
 ---
 
-### 💻 Coding Profiles
+## 📊 GitHub Statistics
 
-- [LeetCode](https://leetcode.com/u/sriarjun23/)
-- [GitHub](https://github.com/sriarjun2)
+<div align="center">
 
----
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sriarjun2&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github)
 
-### 🌐 My Portfolio
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sriarjun2&layout=compact&theme=github_dark&hide_border=true)
 
-[Visit My Personal Portfolio](https://my-personal-portfolio-m4ti.vercel.app)
+![GitHub Streak](https://streak-stats.demolab.com?user=sriarjun2&theme=github-dark-blue&hide_border=true)
 
----
-
-### 📫 Connect With Me
-
-- GitHub: [@sriarjun2](https://github.com/sriarjun2)
-- Portfolio: [my-personal-portfolio-m4ti.vercel.app](https://my-personal-portfolio-m4ti.vercel.app)
+</div>
 
 ---
 
-⭐ *Always learning, always building, always improving.*
+## 🎯 Current Focus
+
+- Strengthening Java fundamentals.
+- Practising DSA problems using the Striver A2Z Sheet.
+- Building practical full-stack applications.
+- Improving database design and application security.
+- Preparing for product-based software engineering roles.
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-sriarjun2-181717?style=for-the-badge&logo=github)](https://github.com/sriarjun2)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Website-7C3AED?style=for-the-badge&logo=vercel)](https://my-personal-portfolio-m4ti.vercel.app)
+
+</div>
+
+---
+
+<div align="center">
+
+### ⭐ Always Learning. Always Building. Always Improving.
+
+*Thanks for visiting my profile!*
+
+</div>
