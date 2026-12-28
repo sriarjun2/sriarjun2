@@ -80,18 +80,28 @@ A responsive personal portfolio showcasing my skills, development journey, educa
 
 A task management application featuring recurring tasks, completion tracking, analytics, and a modern dark interface.
 
-**[🌐 Live Demo](https://my-todo-list-vwkt.vercel.app)**
+**[🌐 Live Demo](https://my-todo-list-vwkt.vercel.app) | [💻 Source Code](https://github.com/sriarjun2/my-todo-list)**
 
-### 4. Smart Expense Tracker
+### 4. Responsive Product Pricing Cards
+
+A modern pricing page featuring a premium black-and-gold design, three pricing plans, and interactive monthly/yearly billing.
+
+- Three pricing plans: Starter, Pro, and Team.
+- Dynamic pricing updates using JavaScript.
+- Responsive layouts for desktop, tablet, and mobile.
+- CSS Grid, transitions, and hover animations.
+- Built using HTML5, CSS3, and JavaScript.
+- Developed as Task 3 of the InternCircle internship.
+
+**[🌐 Live Demo](https://responsive-product-pricing-cards-eight.vercel.app) | [💻 Source Code](https://github.com/sriarjun2/responsive-product-pricing-cards)**
+
+### 5. Smart Expense Tracker
 
 A project focused on tracking expenses and organizing personal financial information.
 
-### 5. Java DSA Practice
+### 6. Java DSA Practice
 
 Practising Java programming, problem-solving, and Data Structures & Algorithms.
-
----
-
 ## 📊 GitHub Statistics
 
 <div align="center">
