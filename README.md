@@ -1,8 +1,6 @@
- <!-- GitHub Profile README | Sri Arjun V -->
+# 👋 Hey, I'm Sri Arjun V
 
 <div align="center">
-
-# Hey, I'm Sri Arjun V 👋
 
 ### Aspiring Full-Stack Developer | React • Java • JavaScript
 
@@ -19,7 +17,7 @@
 
 I'm a B.Tech Artificial Intelligence & Data Science student passionate about software development, problem-solving, and building practical applications.
 
-- 🚀 Developing full-stack web applications.
+- 🚀 Developing real-world web applications.
 - 💻 Working with React, JavaScript, Java, and Supabase.
 - 🧠 Learning Data Structures & Algorithms using Java.
 - 🔐 Exploring authentication, databases, and application security.
@@ -66,42 +64,51 @@ A full-stack business management platform developed for my father's Electrical &
 - Customer registration, login, and enquiries.
 - Customer reviews and project photo gallery.
 - Role-based authentication and database security.
-- React, Vite, Supabase, and PostgreSQL.
+- Built using React, Vite, Supabase, and PostgreSQL.
 
 **[🌐 Live Website](https://pure-tech-management.vercel.app) | [💻 Project Showcase](https://github.com/sriarjun2/pure-tech-project-demo)**
 
-### 2. Personal Portfolio Website
+### 2. Interactive To-Do List Application
 
-A responsive personal portfolio showcasing my skills, development journey, education, and projects.
+A task management application featuring recurring tasks, completion tracking, analytics, and a modern interface.
 
-**[🌐 Live Portfolio](https://my-personal-portfolio-m4ti.vercel.app) | [💻 Source Code](https://github.com/sriarjun2/my-personal-portfolio)**
-
-### 3. Modern To-Do List Application
-
-A task management application featuring recurring tasks, completion tracking, analytics, and a modern dark interface.
+- One-time, daily, weekly, and monthly recurring tasks.
+- Task priorities and categories.
+- Completion history and streak tracking.
+- Search, filter, and sorting functionality.
+- Local Storage for persistent task data.
+- Responsive user interface.
 
 **[🌐 Live Demo](https://my-todo-list-vwkt.vercel.app) | [💻 Source Code](https://github.com/sriarjun2/my-todo-list)**
 
-### 4. Responsive Product Pricing Cards
+### 3. Atmos – Live Weather Dashboard
 
-A modern pricing page featuring a premium black-and-gold design, three pricing plans, and interactive monthly/yearly billing.
+A live weather dashboard that allows users to search for cities and explore current weather conditions and forecasts.
 
-- Three pricing plans: Starter, Pro, and Team.
-- Dynamic pricing updates using JavaScript.
-- Responsive layouts for desktop, tablet, and mobile.
-- CSS Grid, transitions, and hover animations.
-- Built using HTML5, CSS3, and JavaScript.
-- Developed as Task 3 of the InternCircle internship.
+- City-based weather search.
+- Live weather data using the Open-Meteo API.
+- Current weather conditions.
+- Weather forecast information.
+- Dynamic weather interface.
 
-**[🌐 Live Demo](https://responsive-product-pricing-cards-eight.vercel.app) | [💻 Source Code](https://github.com/sriarjun2/responsive-product-pricing-cards)**
+**[💻 Source Code](https://github.com/sriarjun2/atmos-live-weather-dashboard)**
 
-### 5. Smart Expense Tracker
+### 4. ElectroMart – Mini E-Commerce Application
 
-A project focused on tracking expenses and organizing personal financial information.
+A responsive electronics shopping application with interactive product browsing and cart management.
 
-### 6. Java DSA Practice
+- Dynamic product rendering.
+- Product search and category filtering.
+- Shopping cart with quantity management.
+- Automatic subtotal and delivery charge calculation.
+- Local Storage for cart persistence.
+- Checkout preview with demo order confirmation.
+- Responsive design for different screen sizes.
 
-Practising Java programming, problem-solving, and Data Structures & Algorithms.
+**[🌐 Live Demo](https://electromart-sand.vercel.app) | [💻 Source Code](https://github.com/sriarjun2/electromart)**
+
+---
+
 ## 📊 GitHub Statistics
 
 <div align="center">
@@ -118,10 +125,11 @@ Practising Java programming, problem-solving, and Data Structures & Algorithms.
 
 ## 🎯 Current Focus
 
-- Strengthening Java fundamentals.
-- Practising DSA problems using the Striver A2Z Sheet.
+- Strengthening Java programming fundamentals.
+- Practising Data Structures & Algorithms using the Striver A2Z Sheet.
 - Building practical full-stack applications.
 - Improving database design and application security.
+- Learning better problem-solving approaches.
 - Preparing for product-based software engineering roles.
 
 ---
